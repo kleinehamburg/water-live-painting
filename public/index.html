@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101310">
+  <meta name="description" content="《水相》是一件由全国实时地表水水质数据驱动的生成式动态绘画。">
+  <title>水 · A Live Painting of Water</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="stage" id="stage" data-mode="connecting">
+    <canvas class="water-canvas" id="water" aria-label="由实时地表水水质数据驱动的动态绘画"></canvas>
+    <canvas class="fallback-canvas" id="fallback" aria-hidden="true"></canvas>
+    <div class="surface-grain" aria-hidden="true"></div>
+    <div class="edge-shade" aria-hidden="true"></div>
+
+    <section class="brand" id="brand" aria-label="作品标题">
+      <p>A LIVE PAINTING OF WATER</p>
+      <span>实时地表水水质生成绘画</span>
+    </section>
+
+    <aside class="telemetry" id="hud" aria-live="polite" aria-label="水质数据">
+      <div class="telemetry-heading">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="mode-value">CONNECTING</span>
+        <span class="status-line"></span>
+      </div>
+      <div class="telemetry-grid">
+        <div class="metric metric-primary">
+          <span class="metric-label">水质压力</span>
+          <span class="metric-value" id="pressure-value">--</span>
+          <span class="metric-unit">/ 100</span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">中位类别</span>
+          <span class="metric-value" id="class-value">--</span>
+        </div>
+      </div>
+      <dl class="telemetry-details">
+        <div>
+          <dt>抓取</dt>
+          <dd id="observed-value">--</dd>
+        </div>
+        <div>
+          <dt>覆盖</dt>
+          <dd id="coverage-value">连接中</dd>
+        </div>
+        <div>
+          <dt>来源</dt>
+          <dd id="source-value">IPE BLUE MAP</dd>
+        </div>
+      </dl>
+      <p class="status-note" id="status-note" hidden></p>
+      <p class="data-caveat">数据未经审核，仅供参考</p>
+    </aside>
+
+    <div class="hint" id="hint" aria-hidden="true">
+      <span>H</span> 隐藏界面 <i></i> <span>F</span> 全屏 <i></i> 移动 / 点击 扰动水色
+    </div>
+
+    <div class="loading" id="loading" role="status">
+      <span class="loading-mark">水</span>
+      <span class="loading-rule"></span>
+      <span class="loading-copy">正在读取水质</span>
+    </div>
+
+    <div class="corner corner-top" aria-hidden="true"></div>
+    <div class="corner corner-bottom" aria-hidden="true"></div>
+  </main>
+  <noscript>请启用 JavaScript 以观看《水相》。</noscript>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

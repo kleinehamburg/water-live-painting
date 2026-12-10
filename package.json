@@ -1,0 +1,15 @@
+{
+  "name": "water-live-painting",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A live generative painting driven by Chinese surface-water quality data.",
+  "scripts": {
+    "start": "node server/index.js",
+    "data:refresh": "node scripts/fetch-water-data.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
