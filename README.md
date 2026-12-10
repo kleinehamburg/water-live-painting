@@ -132,6 +132,18 @@ scripts/
   fetch-water-data.mjs 静态快照刷新
 ```
 
-## 公网发布
+## 公网版本
 
-本轮只提供本地审核版本。只有在本地画面、数据和交互通过审核后，才进入公网部署。
+作品已发布到 GitHub Pages：
+
+```text
+https://kleinehamburg.github.io/water-live-painting/
+```
+
+源码仓库：
+
+```text
+https://github.com/kleinehamburg/water-live-painting
+```
+
+GitHub Actions 每 10 分钟检查一次 IPE 全国地表水列表，数据变化时提交新的 `public/data/water.json` 并重新部署。
