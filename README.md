@@ -140,10 +140,16 @@ scripts/
 https://kleinehamburg.github.io/water-live-painting/
 ```
 
+Render 常驻抓取版本：
+
+```text
+https://water-live-painting.onrender.com
+```
+
 源码仓库：
 
 ```text
 https://github.com/kleinehamburg/water-live-painting
 ```
 
-GitHub Actions 每 10 分钟检查一次 IPE 全国地表水列表，数据变化时提交新的 `public/data/water.json` 并重新部署。
+GitHub Pages 由 Actions 每 10 分钟检查一次 IPE 全国地表水列表。Render Free Web Service 直接运行 Node 服务，通过 `/api/water` 抓取并缓存 IPE 数据；免费实例在无访问时会休眠，冷启动可能需要约 50 秒。
