@@ -2,14 +2,14 @@
   "mode": "live",
   "source": "IPE BLUE MAP",
   "sourceUrl": "https://www.ipe.org.cn/MapWater/water_2.html?q=2",
-  "observedAt": "2026-12-17T00:58:50.970Z",
-  "fetchedAt": "2026-12-17T00:58:50.970Z",
+  "observedAt": "2026-12-17T06:54:34.978Z",
+  "fetchedAt": "2026-12-17T06:54:34.978Z",
   "pollutionIndex": 20,
   "trend": 0,
   "spread": 0.2,
   "medianWaterClass": 2,
   "cityCoverage": 48,
-  "sectionCount": 1975,
+  "sectionCount": 1879,
   "stations": [
     {
       "id": "110000",
@@ -20,10 +20,10 @@
       "pollutionIndex": 20,
       "waterClass": 2,
       "worstClass": 6,
-      "sectionCount": 224,
+      "sectionCount": 157,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "420100",
@@ -31,13 +31,13 @@
       "province": "湖北省",
       "lat": 30.5657,
       "lon": 114.2826,
-      "pollutionIndex": 60,
-      "waterClass": 4,
+      "pollutionIndex": 40,
+      "waterClass": 3,
       "worstClass": 5,
-      "sectionCount": 282,
-      "trend": 0,
+      "sectionCount": 213,
+      "trend": -20,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "410300",
@@ -51,63 +51,7 @@
       "sectionCount": 9,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
-    },
-    {
-      "id": "210200",
-      "city": "大连市",
-      "province": "辽宁省",
-      "lat": 38.9515,
-      "lon": 121.627,
-      "pollutionIndex": 20,
-      "waterClass": 2,
-      "worstClass": 3,
-      "sectionCount": 13,
-      "trend": 0,
-      "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
-    },
-    {
-      "id": "430100",
-      "city": "长沙市",
-      "province": "湖南省",
-      "lat": 28.1875,
-      "lon": 112.9852,
-      "pollutionIndex": 20,
-      "waterClass": 2,
-      "worstClass": 3,
-      "sectionCount": 29,
-      "trend": 20,
-      "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
-    },
-    {
-      "id": "360100",
-      "city": "南昌市",
-      "province": "江西省",
-      "lat": 28.6822,
-      "lon": 115.8813,
-      "pollutionIndex": 20,
-      "waterClass": 2,
-      "worstClass": 4,
-      "sectionCount": 37,
-      "trend": 0,
-      "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
-    },
-    {
-      "id": "210100",
-      "city": "沈阳市",
-      "province": "辽宁省",
-      "lat": 41.8011,
-      "lon": 123.4443,
-      "pollutionIndex": 30,
-      "waterClass": 2.5,
-      "worstClass": 4,
-      "sectionCount": 16,
-      "trend": 0,
-      "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "340100",
@@ -118,80 +62,10 @@
       "pollutionIndex": 40,
       "waterClass": 3,
       "worstClass": 5,
-      "sectionCount": 64,
+      "sectionCount": 73,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
-    },
-    {
-      "id": "500000",
-      "city": "重庆市",
-      "province": "重庆市",
-      "lat": 29.7918,
-      "lon": 107.1858,
-      "pollutionIndex": 20,
-      "waterClass": 2,
-      "worstClass": 4,
-      "sectionCount": 194,
-      "trend": 0,
-      "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
-    },
-    {
-      "id": "120000",
-      "city": "天津市",
-      "province": "天津市",
-      "lat": 39.1973,
-      "lon": 117.3342,
-      "pollutionIndex": 20,
-      "waterClass": 2,
-      "worstClass": 5,
-      "sectionCount": 39,
-      "trend": -20,
-      "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
-    },
-    {
-      "id": "510700",
-      "city": "绵阳市",
-      "province": "四川省",
-      "lat": 31.493,
-      "lon": 104.696,
-      "pollutionIndex": 20,
-      "waterClass": 2,
-      "worstClass": 3,
-      "sectionCount": 37,
-      "trend": 0,
-      "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
-    },
-    {
-      "id": "520100",
-      "city": "贵阳市",
-      "province": "贵州省",
-      "lat": 26.5672,
-      "lon": 106.6861,
-      "pollutionIndex": 20,
-      "waterClass": 2,
-      "worstClass": 4,
-      "sectionCount": 26,
-      "trend": 0,
-      "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
-    },
-    {
-      "id": "320500",
-      "city": "苏州市",
-      "province": "江苏省",
-      "lat": 31.3091,
-      "lon": 120.6058,
-      "pollutionIndex": 20,
-      "waterClass": 2,
-      "worstClass": 5,
-      "sectionCount": 97,
-      "trend": 0,
-      "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "620100",
@@ -199,13 +73,13 @@
       "province": "甘肃省",
       "lat": 36.0658,
       "lon": 103.7896,
-      "pollutionIndex": 0,
-      "waterClass": 1,
+      "pollutionIndex": 20,
+      "waterClass": 2,
       "worstClass": 2,
-      "sectionCount": 11,
-      "trend": 0,
+      "sectionCount": 15,
+      "trend": 20,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "450100",
@@ -219,7 +93,7 @@
       "sectionCount": 9,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "460100",
@@ -229,11 +103,11 @@
       "lon": 110.3295,
       "pollutionIndex": 40,
       "waterClass": 3,
-      "worstClass": 5,
-      "sectionCount": 32,
+      "worstClass": 6,
+      "sectionCount": 37,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "460200",
@@ -244,10 +118,10 @@
       "pollutionIndex": 40,
       "waterClass": 3,
       "worstClass": 5,
-      "sectionCount": 32,
+      "sectionCount": 35,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "130100",
@@ -261,7 +135,7 @@
       "sectionCount": 51,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "410100",
@@ -269,13 +143,13 @@
       "province": "河南省",
       "lat": 34.763,
       "lon": 113.638,
-      "pollutionIndex": 50,
-      "waterClass": 3.5,
+      "pollutionIndex": 40,
+      "waterClass": 3,
       "worstClass": 6,
       "sectionCount": 6,
-      "trend": 10,
+      "trend": -10,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "420500",
@@ -286,10 +160,24 @@
       "pollutionIndex": 20,
       "waterClass": 2,
       "worstClass": 6,
-      "sectionCount": 37,
+      "sectionCount": 71,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
+    },
+    {
+      "id": "430100",
+      "city": "长沙市",
+      "province": "湖南省",
+      "lat": 28.1875,
+      "lon": 112.9852,
+      "pollutionIndex": 20,
+      "waterClass": 2,
+      "worstClass": 3,
+      "sectionCount": 29,
+      "trend": 0,
+      "dominantIndicator": null,
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "220100",
@@ -300,10 +188,10 @@
       "pollutionIndex": 40,
       "waterClass": 3,
       "worstClass": 5,
-      "sectionCount": 20,
+      "sectionCount": 19,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "320300",
@@ -314,10 +202,38 @@
       "pollutionIndex": 40,
       "waterClass": 3,
       "worstClass": 6,
-      "sectionCount": 57,
+      "sectionCount": 56,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
+    },
+    {
+      "id": "320500",
+      "city": "苏州市",
+      "province": "江苏省",
+      "lat": 31.3091,
+      "lon": 120.6058,
+      "pollutionIndex": 20,
+      "waterClass": 2,
+      "worstClass": 5,
+      "sectionCount": 95,
+      "trend": 0,
+      "dominantIndicator": null,
+      "observedAt": "2026-12-17T06:54:34.978Z"
+    },
+    {
+      "id": "360100",
+      "city": "南昌市",
+      "province": "江西省",
+      "lat": 28.6822,
+      "lon": 115.8813,
+      "pollutionIndex": 20,
+      "waterClass": 2,
+      "worstClass": 4,
+      "sectionCount": 37,
+      "trend": 0,
+      "dominantIndicator": null,
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "370100",
@@ -327,11 +243,11 @@
       "lon": 117.1989,
       "pollutionIndex": 40,
       "waterClass": 3,
-      "worstClass": 4,
-      "sectionCount": 23,
+      "worstClass": 5,
+      "sectionCount": 24,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "310000",
@@ -342,10 +258,24 @@
       "pollutionIndex": 20,
       "waterClass": 2,
       "worstClass": 4,
+      "sectionCount": 40,
+      "trend": 0,
+      "dominantIndicator": null,
+      "observedAt": "2026-12-17T06:54:34.978Z"
+    },
+    {
+      "id": "120000",
+      "city": "天津市",
+      "province": "天津市",
+      "lat": 39.1973,
+      "lon": 117.3342,
+      "pollutionIndex": 20,
+      "waterClass": 2,
+      "worstClass": 5,
       "sectionCount": 39,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "530100",
@@ -359,7 +289,77 @@
       "sectionCount": 72,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
+    },
+    {
+      "id": "500000",
+      "city": "重庆市",
+      "province": "重庆市",
+      "lat": 29.7918,
+      "lon": 107.1858,
+      "pollutionIndex": 20,
+      "waterClass": 2,
+      "worstClass": 4,
+      "sectionCount": 193,
+      "trend": 0,
+      "dominantIndicator": null,
+      "observedAt": "2026-12-17T06:54:34.978Z"
+    },
+    {
+      "id": "210200",
+      "city": "大连市",
+      "province": "辽宁省",
+      "lat": 38.9515,
+      "lon": 121.627,
+      "pollutionIndex": 20,
+      "waterClass": 2,
+      "worstClass": 3,
+      "sectionCount": 16,
+      "trend": 0,
+      "dominantIndicator": null,
+      "observedAt": "2026-12-17T06:54:34.978Z"
+    },
+    {
+      "id": "210100",
+      "city": "沈阳市",
+      "province": "辽宁省",
+      "lat": 41.8011,
+      "lon": 123.4443,
+      "pollutionIndex": 30,
+      "waterClass": 2.5,
+      "worstClass": 4,
+      "sectionCount": 16,
+      "trend": 0,
+      "dominantIndicator": null,
+      "observedAt": "2026-12-17T06:54:34.978Z"
+    },
+    {
+      "id": "510700",
+      "city": "绵阳市",
+      "province": "四川省",
+      "lat": 31.493,
+      "lon": 104.696,
+      "pollutionIndex": 20,
+      "waterClass": 2,
+      "worstClass": 3,
+      "sectionCount": 37,
+      "trend": 0,
+      "dominantIndicator": null,
+      "observedAt": "2026-12-17T06:54:34.978Z"
+    },
+    {
+      "id": "520100",
+      "city": "贵阳市",
+      "province": "贵州省",
+      "lat": 26.5672,
+      "lon": 106.6861,
+      "pollutionIndex": 20,
+      "waterClass": 2,
+      "worstClass": 3,
+      "sectionCount": 23,
+      "trend": 0,
+      "dominantIndicator": null,
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "330200",
@@ -369,11 +369,11 @@
       "lon": 121.661,
       "pollutionIndex": 40,
       "waterClass": 3,
-      "worstClass": 4,
+      "worstClass": 5,
       "sectionCount": 19,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "330300",
@@ -384,10 +384,10 @@
       "pollutionIndex": 40,
       "waterClass": 3,
       "worstClass": 5,
-      "sectionCount": 71,
+      "sectionCount": 73,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "330100",
@@ -398,10 +398,10 @@
       "pollutionIndex": 20,
       "waterClass": 2,
       "worstClass": 4,
-      "sectionCount": 33,
+      "sectionCount": 35,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "441900",
@@ -412,10 +412,10 @@
       "pollutionIndex": 40,
       "waterClass": 3,
       "worstClass": 4,
-      "sectionCount": 11,
+      "sectionCount": 10,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "230100",
@@ -426,10 +426,10 @@
       "pollutionIndex": 40,
       "waterClass": 3,
       "worstClass": 5,
-      "sectionCount": 22,
+      "sectionCount": 29,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "350200",
@@ -437,13 +437,13 @@
       "province": "福建省",
       "lat": 24.5441,
       "lon": 118.1118,
-      "pollutionIndex": 30,
-      "waterClass": 2.5,
-      "worstClass": 3,
+      "pollutionIndex": 20,
+      "waterClass": 2,
+      "worstClass": 2,
       "sectionCount": 2,
-      "trend": 10,
+      "trend": -10,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "130200",
@@ -454,10 +454,24 @@
       "pollutionIndex": 20,
       "waterClass": 2,
       "worstClass": 4,
-      "sectionCount": 15,
-      "trend": -10,
+      "sectionCount": 9,
+      "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
+    },
+    {
+      "id": "350100",
+      "city": "福州市",
+      "province": "福建省",
+      "lat": 26.0592,
+      "lon": 119.3734,
+      "pollutionIndex": 20,
+      "waterClass": 2,
+      "worstClass": 4,
+      "sectionCount": 20,
+      "trend": 0,
+      "dominantIndicator": null,
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "510100",
@@ -468,10 +482,10 @@
       "pollutionIndex": 20,
       "waterClass": 2,
       "worstClass": 4,
-      "sectionCount": 71,
+      "sectionCount": 69,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "440400",
@@ -485,7 +499,7 @@
       "sectionCount": 8,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "442000",
@@ -499,21 +513,7 @@
       "sectionCount": 12,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
-    },
-    {
-      "id": "350100",
-      "city": "福州市",
-      "province": "福建省",
-      "lat": 26.0592,
-      "lon": 119.3734,
-      "pollutionIndex": 20,
-      "waterClass": 2,
-      "worstClass": 4,
-      "sectionCount": 24,
-      "trend": 0,
-      "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "610100",
@@ -527,7 +527,7 @@
       "sectionCount": 20,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "140100",
@@ -541,7 +541,7 @@
       "sectionCount": 10,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "640100",
@@ -555,7 +555,7 @@
       "sectionCount": 22,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "320100",
@@ -569,7 +569,7 @@
       "sectionCount": 49,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "370200",
@@ -583,35 +583,7 @@
       "sectionCount": 32,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
-    },
-    {
-      "id": "440600",
-      "city": "佛山市",
-      "province": "广东省",
-      "lat": 22.9853,
-      "lon": 113.0644,
-      "pollutionIndex": 20,
-      "waterClass": 2,
-      "worstClass": 3,
-      "sectionCount": 9,
-      "trend": 0,
-      "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
-    },
-    {
-      "id": "440300",
-      "city": "深圳市",
-      "province": "广东省",
-      "lat": 22.605,
-      "lon": 114.1536,
-      "pollutionIndex": 20,
-      "waterClass": 2,
-      "worstClass": 4,
-      "sectionCount": 19,
-      "trend": -20,
-      "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "650100",
@@ -625,7 +597,7 @@
       "sectionCount": 16,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "440100",
@@ -636,10 +608,24 @@
       "pollutionIndex": 40,
       "waterClass": 3,
       "worstClass": 4,
-      "sectionCount": 24,
+      "sectionCount": 21,
+      "trend": 0,
+      "dominantIndicator": null,
+      "observedAt": "2026-12-17T06:54:34.978Z"
+    },
+    {
+      "id": "440300",
+      "city": "深圳市",
+      "province": "广东省",
+      "lat": 22.605,
+      "lon": 114.1536,
+      "pollutionIndex": 40,
+      "waterClass": 3,
+      "worstClass": 4,
+      "sectionCount": 13,
       "trend": 20,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "540100",
@@ -653,7 +639,7 @@
       "sectionCount": 5,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "150100",
@@ -667,7 +653,7 @@
       "sectionCount": 5,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
     },
     {
       "id": "630100",
@@ -681,7 +667,21 @@
       "sectionCount": 20,
       "trend": 0,
       "dominantIndicator": null,
-      "observedAt": "2026-12-17T00:58:50.970Z"
+      "observedAt": "2026-12-17T06:54:34.978Z"
+    },
+    {
+      "id": "440600",
+      "city": "佛山市",
+      "province": "广东省",
+      "lat": 22.9853,
+      "lon": 113.0644,
+      "pollutionIndex": 20,
+      "waterClass": 2,
+      "worstClass": 3,
+      "sectionCount": 8,
+      "trend": 0,
+      "dominantIndicator": null,
+      "observedAt": "2026-12-17T06:54:34.978Z"
     }
   ]
 }
